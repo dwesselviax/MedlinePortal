@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { ApolloProvider } from '@apollo/client/react';
 import { AppProvider } from './context/AppContext';
 import { apolloClient } from './lib/graphql';
@@ -23,7 +23,7 @@ export default function App() {
   return (
     <ApolloProvider client={apolloClient}>
       <AppProvider>
-        <BrowserRouter>
+        <HashRouter>
           <Routes>
             <Route path="/" element={<Layout />}>
               <Route index element={<Navigate to="/account" replace />} />
@@ -44,7 +44,7 @@ export default function App() {
               <Route path="approvals" element={<OrderApproval />} />
             </Route>
           </Routes>
-        </BrowserRouter>
+        </HashRouter>
       </AppProvider>
     </ApolloProvider>
   );
