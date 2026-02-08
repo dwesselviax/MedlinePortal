@@ -346,9 +346,14 @@ export default function ProductSearch() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                   {paginatedProducts.map((product) => (
                     <div key={product.id} className="card-hover flex flex-col">
-                      {/* Image Placeholder */}
-                      <div className="w-full h-40 bg-gray-100 rounded-md mb-4 flex items-center justify-center border border-gray-200">
-                        <Package className="w-12 h-12 text-gray-400" />
+                      {/* Product Image */}
+                      <div className="w-full h-40 bg-gray-100 rounded-md mb-4 overflow-hidden border border-gray-200">
+                        <img
+                          src={product.imageUrl}
+                          alt={product.name}
+                          className="w-full h-full object-cover"
+                          onError={(e) => { e.target.style.display = 'none'; e.target.parentNode.classList.add('flex', 'items-center', 'justify-center'); e.target.insertAdjacentHTML('afterend', '<svg class="w-12 h-12 text-gray-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>'); }}
+                        />
                       </div>
 
                       {/* Product Info */}

@@ -1,5 +1,40 @@
 // Mock data for B2B Medical Supply Ordering Portal
 
+const PRODUCT_IMAGES = {
+  'prod_001': 'https://images.unsplash.com/photo-1628235176517-71013205a2de?w=400&h=400&fit=crop',
+  'prod_002': 'https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?w=400&h=400&fit=crop',
+  'prod_003': 'https://images.unsplash.com/photo-1541599468348-e96984315921?w=400&h=400&fit=crop',
+  'prod_004': 'https://images.unsplash.com/photo-1583947581924-860bda6a26df?w=400&h=400&fit=crop',
+  'prod_005': 'https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?w=400&h=400&fit=crop',
+  'prod_006': 'https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=400&h=400&fit=crop',
+  'prod_007': 'https://images.unsplash.com/photo-1579154204601-01588f351e67?w=400&h=400&fit=crop',
+  'prod_008': 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&h=400&fit=crop',
+  'prod_009': 'https://images.unsplash.com/photo-1584634731339-252c581abfc5?w=400&h=400&fit=crop',
+  'prod_010': 'https://images.unsplash.com/photo-1584483720412-ce931f4aefa8?w=400&h=400&fit=crop',
+  'prod_011': 'https://images.unsplash.com/photo-1707944745860-4615eb585a41?w=400&h=400&fit=crop',
+  'prod_012': 'https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&h=400&fit=crop',
+  'prod_013': 'https://images.unsplash.com/photo-1607354175781-c03c7b8b0f04?w=400&h=400&fit=crop',
+  'prod_014': 'https://images.unsplash.com/photo-1609725236589-d987ffc8133a?w=400&h=400&fit=crop',
+  'prod_015': 'https://images.unsplash.com/photo-1695048441357-b5fab05fa63d?w=400&h=400&fit=crop',
+  'prod_016': 'https://images.unsplash.com/photo-1512678080530-7760d81faba6?w=400&h=400&fit=crop',
+  'prod_017': 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=400&h=400&fit=crop',
+  'prod_018': 'https://images.unsplash.com/photo-1622818426197-d54f85b88690?w=400&h=400&fit=crop',
+  'prod_019': 'https://images.unsplash.com/photo-1576671081837-49000212a370?w=400&h=400&fit=crop',
+  'prod_020': 'https://images.unsplash.com/photo-1595464144526-5fb181b74625?w=400&h=400&fit=crop',
+  'prod_021': 'https://images.unsplash.com/photo-1746806942587-88ab0c45ad6f?w=400&h=400&fit=crop',
+  'prod_022': 'https://images.unsplash.com/photo-1576765608866-5b51046452be?w=400&h=400&fit=crop',
+  'prod_023': 'https://images.unsplash.com/photo-1504439468489-c8920d796a29?w=400&h=400&fit=crop',
+  'prod_024': 'https://images.unsplash.com/photo-1421757381940-5d269570b21c?w=400&h=400&fit=crop',
+  'prod_025': 'https://images.unsplash.com/photo-1609840534195-e6385ca0d10a?w=400&h=400&fit=crop',
+  'prod_026': 'https://images.unsplash.com/photo-1599493758596-fe2b083e3f0f?w=400&h=400&fit=crop',
+  'prod_027': 'https://images.unsplash.com/photo-1595687973201-0095ff7a302e?w=400&h=400&fit=crop',
+  'prod_028': 'https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=400&h=400&fit=crop',
+  'prod_029': 'https://images.unsplash.com/photo-1732278881253-ed69fb34e01e?w=400&h=400&fit=crop',
+  'prod_030': 'https://images.unsplash.com/photo-1583830379747-195159d0de82?w=400&h=400&fit=crop',
+  'prod_031': 'https://images.unsplash.com/photo-1583947581279-4eec08383c38?w=400&h=400&fit=crop',
+  'prod_032': 'https://images.unsplash.com/photo-1609840534277-88833ef3ddeb?w=400&h=400&fit=crop',
+};
+
 const MANUFACTURERS = [
   'Medline Industries',
   'Cardinal Health',
@@ -39,7 +74,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Nitrile+Gloves',
+    imageUrl: PRODUCT_IMAGES['prod_001'],
     minOrderQty: 1,
   },
   {
@@ -55,7 +90,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Latex+Gloves',
+    imageUrl: PRODUCT_IMAGES['prod_002'],
     minOrderQty: 1,
   },
   {
@@ -71,7 +106,7 @@ export const products = [
     stockStatus: 'Limited',
     onContract: true,
     onFormulary: false,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Vinyl+Gloves',
+    imageUrl: PRODUCT_IMAGES['prod_003'],
     minOrderQty: 2,
   },
   {
@@ -87,7 +122,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Gauze+Pads',
+    imageUrl: PRODUCT_IMAGES['prod_004'],
     minOrderQty: 1,
   },
   {
@@ -103,7 +138,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Hydrocolloid+Dressing',
+    imageUrl: PRODUCT_IMAGES['prod_005'],
     minOrderQty: 1,
   },
   {
@@ -119,7 +154,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Syringes',
+    imageUrl: PRODUCT_IMAGES['prod_006'],
     minOrderQty: 1,
   },
   {
@@ -135,7 +170,7 @@ export const products = [
     stockStatus: 'Backordered',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Hypodermic+Needles',
+    imageUrl: PRODUCT_IMAGES['prod_007'],
     minOrderQty: 1,
   },
   {
@@ -151,7 +186,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: false,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Elastic+Bandage',
+    imageUrl: PRODUCT_IMAGES['prod_008'],
     minOrderQty: 1,
   },
   {
@@ -167,7 +202,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Surgical+Mask',
+    imageUrl: PRODUCT_IMAGES['prod_009'],
     minOrderQty: 1,
   },
   {
@@ -183,7 +218,7 @@ export const products = [
     stockStatus: 'Limited',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=N95+Mask',
+    imageUrl: PRODUCT_IMAGES['prod_010'],
     minOrderQty: 2,
   },
   {
@@ -199,7 +234,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Protective+Eyewear',
+    imageUrl: PRODUCT_IMAGES['prod_011'],
     minOrderQty: 1,
   },
   {
@@ -215,7 +250,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: false,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Specimen+Cup',
+    imageUrl: PRODUCT_IMAGES['prod_012'],
     minOrderQty: 1,
   },
   {
@@ -231,7 +266,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Vacutainer+Tube',
+    imageUrl: PRODUCT_IMAGES['prod_013'],
     minOrderQty: 1,
   },
   {
@@ -247,7 +282,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Thermometer',
+    imageUrl: PRODUCT_IMAGES['prod_014'],
     minOrderQty: 1,
   },
   {
@@ -263,7 +298,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: false,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Digital+Thermometer',
+    imageUrl: PRODUCT_IMAGES['prod_015'],
     minOrderQty: 1,
   },
   {
@@ -279,7 +314,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Incontinence+Pad',
+    imageUrl: PRODUCT_IMAGES['prod_016'],
     minOrderQty: 2,
   },
   {
@@ -295,7 +330,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: false,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Incontinence+Brief',
+    imageUrl: PRODUCT_IMAGES['prod_017'],
     minOrderQty: 1,
   },
   {
@@ -311,7 +346,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Nutrition+Drink',
+    imageUrl: PRODUCT_IMAGES['prod_018'],
     minOrderQty: 1,
   },
   {
@@ -327,7 +362,7 @@ export const products = [
     stockStatus: 'Limited',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Tube+Feeding',
+    imageUrl: PRODUCT_IMAGES['prod_019'],
     minOrderQty: 1,
   },
   {
@@ -343,7 +378,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Foley+Catheter',
+    imageUrl: PRODUCT_IMAGES['prod_020'],
     minOrderQty: 1,
   },
   {
@@ -359,7 +394,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=IV+Catheter',
+    imageUrl: PRODUCT_IMAGES['prod_021'],
     minOrderQty: 1,
   },
   {
@@ -375,7 +410,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Surgical+Glove',
+    imageUrl: PRODUCT_IMAGES['prod_022'],
     minOrderQty: 1,
   },
   {
@@ -391,7 +426,7 @@ export const products = [
     stockStatus: 'Backordered',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Surgical+Gown',
+    imageUrl: PRODUCT_IMAGES['prod_023'],
     minOrderQty: 1,
   },
   {
@@ -407,7 +442,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: false,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Surgical+Drape',
+    imageUrl: PRODUCT_IMAGES['prod_024'],
     minOrderQty: 1,
   },
   {
@@ -423,7 +458,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: false,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Adhesive+Bandage',
+    imageUrl: PRODUCT_IMAGES['prod_025'],
     minOrderQty: 1,
   },
   {
@@ -439,7 +474,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Alcohol+Prep',
+    imageUrl: PRODUCT_IMAGES['prod_026'],
     minOrderQty: 2,
   },
   {
@@ -455,7 +490,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Sharps+Container',
+    imageUrl: PRODUCT_IMAGES['prod_027'],
     minOrderQty: 1,
   },
   {
@@ -471,7 +506,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: false,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Non-Sterile+Glove',
+    imageUrl: PRODUCT_IMAGES['prod_028'],
     minOrderQty: 2,
   },
   {
@@ -487,7 +522,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: false,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Elastic+Tape',
+    imageUrl: PRODUCT_IMAGES['prod_029'],
     minOrderQty: 1,
   },
   {
@@ -503,7 +538,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Saline+Solution',
+    imageUrl: PRODUCT_IMAGES['prod_030'],
     minOrderQty: 1,
   },
   {
@@ -519,7 +554,7 @@ export const products = [
     stockStatus: 'In Stock',
     onContract: true,
     onFormulary: true,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Hand+Sanitizer',
+    imageUrl: PRODUCT_IMAGES['prod_031'],
     minOrderQty: 1,
   },
   {
@@ -535,7 +570,7 @@ export const products = [
     stockStatus: 'Limited',
     onContract: false,
     onFormulary: false,
-    imageUrl: 'https://via.placeholder.com/200x200?text=Compression+Wrap',
+    imageUrl: PRODUCT_IMAGES['prod_032'],
     minOrderQty: 1,
   },
 ];
