@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+/* Medline-inspired blue/white B2B styling */
+:root {
+  --color-primary: #003DA5;
+  --color-primary-dark: #002D7A;
+  --color-primary-light: #0057CC;
+  --color-accent: #00A651;
+  --color-accent-light: #90E9B8;
+  --color-warning: #F5A623;
+  --color-danger: #D0021B;
+  --color-bg: #F4F6F9;
+  --color-white: #FFFFFF;
+  --color-text: #1E1E1E;
+  --color-text-light: #6B7280;
+  --color-border: #D1D5DB;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* Tailwind utilities for custom colors */
+@layer components {
+  .btn-primary {
+    @apply bg-[#003DA5] hover:bg-[#002D7A] text-white font-semibold py-2 px-4 rounded-md transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold py-2 px-4 rounded-md transition-colors;
+  }
+
+  .btn-accent {
+    @apply bg-[#00A651] hover:bg-[#008C3F] text-white font-semibold py-2 px-4 rounded-md transition-colors;
+  }
+
+  .btn-danger {
+    @apply bg-[#D0021B] hover:bg-[#A50117] text-white font-semibold py-2 px-4 rounded-md transition-colors;
+  }
+
+  .badge-in-stock {
+    @apply bg-[#90E9B8] text-[#003D5C] text-xs font-semibold px-3 py-1 rounded-full;
+  }
+
+  .badge-limited {
+    @apply bg-[#F5A623] text-white text-xs font-semibold px-3 py-1 rounded-full;
+  }
+
+  .badge-backorder {
+    @apply bg-red-100 text-[#D0021B] text-xs font-semibold px-3 py-1 rounded-full;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-[#D1D5DB] p-4;
+  }
+
+  .card-hover {
+    @apply bg-white rounded-lg shadow-sm border border-[#D1D5DB] p-4 hover:shadow-md hover:border-[#003DA5] transition-all cursor-pointer;
+  }
+
+  .input-field {
+    @apply border border-[#D1D5DB] rounded-md py-2 px-3 focus:outline-none focus:ring-2 focus:ring-[#003DA5] focus:border-transparent;
+  }
+
+  .table-header {
+    @apply bg-[#F4F6F9] border-b border-[#D1D5DB] px-4 py-3 text-sm font-semibold text-[#1E1E1E];
+  }
+
+  .table-cell {
+    @apply border-b border-[#D1D5DB] px-4 py-3 text-sm text-[#1E1E1E];
+  }
+
+  .divider {
+    @apply border-t border-[#D1D5DB];
+  }
+
+  .text-muted {
+    @apply text-[#6B7280];
+  }
+}
+
+/* Global animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
